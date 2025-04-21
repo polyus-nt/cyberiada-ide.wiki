@@ -14,6 +14,6 @@
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
   ```
 3. Установить [avrdude](https://formulae.brew.sh/formula/avrdude): `brew install avrdude`
-4. Перезапустить Lapki IDE, если он был до этого запущен.
+4. Перезапустить Cyberiada IDE, если он был до этого запущен.
 
 
